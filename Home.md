@@ -9,7 +9,7 @@ Created a Home page using HTML,CSS & Bootstrap to find weather report of entered
 ![](https://github.com/SireeshaKeesara/CS5551_ICP2/blob/master/home%20page%20html.PNG)
 
 # **Controller Java Script**
-Coded an angular js page to find the weather forecast for entered dynamic State code and city using scope and http get methods of angular JS .
+Coded an angular js page to find the weather forecast for entered dynamic State code and city using scope and http get methods of angular JS from an API .
 ![](https://github.com/SireeshaKeesara/CS5551_ICP2/blob/master/response%20js.PNG)
 
 # **CSS**
